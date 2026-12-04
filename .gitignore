@@ -1,0 +1,7 @@
+*.exe
+*.apk
+.gradle/
+**/build/
+local.properties
+.idea/
+*.jks

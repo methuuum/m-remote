@@ -4,7 +4,7 @@
 
 - Native JPEG desktop preview, multi-monitor selection, input, clipboard, media and file transfer.
 - Basic monitoring, pairing, TLS pinning, local interactive permission, themes and consistent branding.
-- Windows cross-build and portable tests completed previously; Android APK and real-device sessions not verified.
+- Windows and Android CI builds and the v0.2.0 release job passed in GitHub Actions build #2; real-device sessions remain unverified.
 
 ## 0.1.0 — Native Power Control (preview)
 
